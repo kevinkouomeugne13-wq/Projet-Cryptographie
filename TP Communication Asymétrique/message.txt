@@ -1,0 +1,3 @@
+Bonjour,
+Test de communication RSA.
+Le message est chiffré avec la clé publique de S1 puis déchiffré avec sa clé privée.
